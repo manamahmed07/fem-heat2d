@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "fem-heat2d: a compact finite-element solver for 2D heat conduction"
+type: software
+authors:
+  - family-names: Ahmed
+    given-names: Manam
+version: 0.1.0
+date-released: "2026-12-31"
+license: MIT
+keywords:
+  - finite element method
+  - heat conduction
+  - heat exchanger
+  - fin
+  - thermal stress
+abstract: >-
+  Linear-triangle finite-element solver for steady and transient 2D heat
+  conduction (plane and axisymmetric) with prescribed-temperature, heat-flux
+  and convection boundary conditions, several materials, heat-rate and
+  energy-balance post-processing and a closed-form thermal-stress estimate for
+  tube walls.

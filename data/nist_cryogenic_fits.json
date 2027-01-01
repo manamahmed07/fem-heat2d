@@ -1,0 +1,27 @@
+{
+  "_comment": "Thermal-conductivity curve fits transcribed from the NIST Cryogenic Material Properties pages (see SOURCES.md). k in W/(m K), T in K.",
+  "304_stainless": {
+    "title": "Material Properties: 304 Stainless (UNS S30400)",
+    "form": "log10_polynomial",
+    "equation": "log10 k = a + b x + c x^2 + ... + i x^8, x = log10 T",
+    "coefficients": [-1.4087, 1.3982, 0.2543, -0.6260, 0.2334, 0.4256, -0.4658, 0.1650, -0.0199],
+    "data_range_K": [4, 300],
+    "fit_error_percent": 2
+  },
+  "6061_T6_aluminum": {
+    "title": "Material Properties: 6061-T6 Aluminum (UNS A96061)",
+    "form": "log10_polynomial",
+    "equation": "log10 k = a + b x + c x^2 + ... + i x^8, x = log10 T",
+    "coefficients": [0.07918, 1.0957, -0.07277, 0.08084, 0.02803, -0.09464, 0.04179, -0.00571, 0.0],
+    "data_range_K": [4, 300],
+    "fit_error_percent": 0.5
+  },
+  "ofhc_copper_rrr50": {
+    "title": "Material Properties: OFHC Copper (UNS C10100/C10200), RRR = 50",
+    "form": "rational_sqrt",
+    "equation": "log10 k = (a + c T^0.5 + e T + g T^1.5 + i T^2) / (1 + b T^0.5 + d T + f T^1.5 + h T^2)",
+    "coefficients": {"a": 1.8743, "b": -0.41538, "c": -0.6018, "d": 0.13294, "e": 0.26426, "f": -0.0219, "g": -0.051276, "h": 0.0014871, "i": 0.003723},
+    "data_range_K": [4, 300],
+    "fit_error_percent": 2
+  }
+}

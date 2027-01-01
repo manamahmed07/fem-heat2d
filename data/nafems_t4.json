@@ -1,0 +1,14 @@
+{
+  "_comment": "NAFEMS benchmark T4, two-dimensional heat transfer with convection. Industry code-verification benchmark, NOT measured data. Figures transcribed from the vendor documentation pages listed in SOURCES.md.",
+  "width_m": 0.6,
+  "height_m": 1.0,
+  "conductivity_W_per_mK": 52.0,
+  "film_coefficient_W_per_m2K": 750.0,
+  "ambient_temperature_degC": 0.0,
+  "bottom_edge_temperature_degC": 100.0,
+  "left_edge": "insulated",
+  "right_and_top_edges": "convection",
+  "target_point_m": [0.6, 0.2],
+  "target_temperature_degC": 18.3,
+  "target_note": "18.30 degC is the reference value stated on the fetched Altair page; the fetched Ansys page (NAFEMS T4, modified) gives the geometry and boundary conditions and tabulates 18.3 degC at a temperature ratio of 1.00. The value 18.25 degC often quoted for the original NAFEMS report could not be confirmed from a source fetched in this work."
+}

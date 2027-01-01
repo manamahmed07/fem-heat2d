@@ -1,0 +1,46 @@
+{
+  "_comment": "Experiment parameters transcribed from the authors' analysis script oneDkhEstimator.py (V1.0.0, MIT licence) and parameter estimates transcribed from 'Temperature Results.xlsx' of the Mendeley dataset (CC BY 4.0). See ../SOURCES.md. Nothing in this file was adjusted.",
+  "rod_diameter_m": 0.003175,
+  "model_length_m": 0.150,
+  "wind_speed_m_per_s": 5.0,
+  "ambient_temperature_degC": 20.5,
+  "sampling_interval_s": 0.2,
+  "air_properties_used_by_authors": {
+    "rho_kg_per_m3": 1.23,
+    "mu_Pa_s": 1.789e-05,
+    "Pr": 0.71,
+    "k_W_per_mK": 0.02602
+  },
+  "runs": {
+    "75ss1": {
+      "file": "75ss1.csv",
+      "sha256": "5c3315aee6bd8bca19e32837bb81263ecf8fc7e78b0c4c1e2d1dd904a8efd3d5",
+      "material": "SAE 304 stainless steel",
+      "nist_material": "304_stainless",
+      "thermocouple_positions_m": [0.0, 0.007, 0.014, 0.021, 0.028, 0.035],
+      "rho_kg_per_m3": 8030.0,
+      "cp_J_per_kgK": 502.0,
+      "authors_estimate": {"h_W_per_m2K": 172.0105, "k_W_per_mK": 15.4597, "h_95ci": 1.3438, "k_95ci": 0.1203}
+    },
+    "75al1": {
+      "file": "75al1.csv",
+      "sha256": "8a923f40a6c3a6652576d0043f66dda90017a869eb061765c751c4320c194a5e",
+      "material": "Al 6061-T6",
+      "nist_material": "6061_T6_aluminum",
+      "thermocouple_positions_m": [0.0, 0.01, 0.02, 0.03, 0.04, 0.05],
+      "rho_kg_per_m3": 2767.99,
+      "cp_J_per_kgK": 896.0,
+      "authors_estimate": {"h_W_per_m2K": 139.1426, "k_W_per_mK": 153.6807, "h_95ci": 0.8509, "k_95ci": 0.9487}
+    },
+    "75cu1": {
+      "file": "75cu1.csv",
+      "sha256": "97625bc3fd6be254e21274e46334214d0c607b9c639c80a9de04b6e98e4ba715",
+      "material": "Cu 110 (H04)",
+      "nist_material": "ofhc_copper_rrr50",
+      "thermocouple_positions_m": [0.0, 0.015, 0.03, 0.045, 0.06, 0.075],
+      "rho_kg_per_m3": 8912.93,
+      "cp_J_per_kgK": 384.93,
+      "authors_estimate": {"h_W_per_m2K": 163.0761, "k_W_per_mK": 376.7062, "h_95ci": 1.4305, "k_95ci": 3.3284}
+    }
+  }
+}
